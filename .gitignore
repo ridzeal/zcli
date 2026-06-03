@@ -1,0 +1,44 @@
+# Rust
+/target
+**/*.rs.bk
+*.pdb
+Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+*.key
+*.pem
+*.secret
+*.p12
+*.jks
+
+# Local overrides (never commit personal config)
+profiles/*/commands/
+profiles/*/workflows/
+profiles/*/references/
+*.local.*
+
+# Dev plans (local roadmap, not part of the crate)
+plan/
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# Profile install markers
+~/.agents/.zcli-installed

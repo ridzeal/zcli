@@ -1,0 +1,23 @@
+[user]
+	email = ridzeal@gmail.com
+	name = Riadhi Aditya
+[init]
+	defaultBranch = main
+[push]
+	autoSetupRemote = true
+[core]
+	editor = nvim
+	excludesfile = ~/.gitignore_global
+[alias]
+	st = status
+	co = checkout
+	br = branch
+	ci = commit
+	unstage = reset HEAD --
+	last = log -1 HEAD
+[diff]
+	tool = nvimdiff
+[merge]
+	tool = nvimdiff
+[rebase]
+	autosquash = true

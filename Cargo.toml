@@ -1,0 +1,11 @@
+[package]
+name = "zcli"
+version = "0.1.0"
+edition = "2021"
+description = "Developer workspace CLI — install profiles, manage dotfiles, scaffold projects"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+include_dir = "0.7"
+anyhow = "1"
+colored = "2"
